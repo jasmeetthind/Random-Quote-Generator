@@ -1,0 +1,48 @@
+// Curated fallback catalog — used when the live source is unreachable.
+export const QUOTES = [
+  { text: "The way to get started is to quit talking and begin doing.", author: "Walt Disney", tag: "action" },
+  { text: "Do not wait for the perfect moment, take the moment and make it perfect.", author: "Unknown", tag: "action" },
+  { text: "It always seems impossible until it is done.", author: "Nelson Mandela", tag: "perseverance" },
+  { text: "Success is not final, failure is not fatal: it is the courage to continue that counts.", author: "Winston Churchill", tag: "perseverance" },
+  { text: "Your time is limited, so don't waste it living someone else's life.", author: "Steve Jobs", tag: "purpose" },
+  { text: "The only way to do great work is to love what you do.", author: "Steve Jobs", tag: "purpose" },
+  { text: "What lies behind us and what lies before us are tiny matters compared to what lies within us.", author: "Ralph Waldo Emerson", tag: "mindset" },
+  { text: "Believe you can and you're halfway there.", author: "Theodore Roosevelt", tag: "mindset" },
+  { text: "The future belongs to those who believe in the beauty of their dreams.", author: "Eleanor Roosevelt", tag: "dreams" },
+  { text: "Twenty years from now you will be more disappointed by the things you didn't do than by the ones you did.", author: "Mark Twain", tag: "courage" },
+  { text: "You miss one hundred percent of the shots you don't take.", author: "Wayne Gretzky", tag: "courage" },
+  { text: "I have not failed. I've just found ten thousand ways that won't work.", author: "Thomas Edison", tag: "perseverance" },
+  { text: "Life is what happens when you're busy making other plans.", author: "John Lennon", tag: "life" },
+  { text: "In the middle of every difficulty lies opportunity.", author: "Albert Einstein", tag: "mindset" },
+  { text: "Try not to become a person of success, but rather a person of value.", author: "Albert Einstein", tag: "values" },
+  { text: "Keep your face always toward the sunshine, and shadows will fall behind you.", author: "Walt Whitman", tag: "mindset" },
+  { text: "Well done is better than well said.", author: "Benjamin Franklin", tag: "action" },
+  { text: "Whether you think you can or you think you can't, you're right.", author: "Henry Ford", tag: "mindset" },
+  { text: "The best way to predict the future is to create it.", author: "Peter Drucker", tag: "purpose" },
+  { text: "Everything you've ever wanted is on the other side of fear.", author: "George Addair", tag: "courage" },
+  { text: "Hardships often prepare ordinary people for an extraordinary destiny.", author: "C.S. Lewis", tag: "perseverance" },
+  { text: "Act as if what you do makes a difference. It does.", author: "William James", tag: "purpose" },
+  { text: "You are never too old to set another goal or to dream a new dream.", author: "C.S. Lewis", tag: "dreams" },
+  { text: "Certain things catch your eye, but pursue only those that capture the heart.", author: "Ancient Indian Proverb", tag: "purpose" },
+  { text: "A person who never made a mistake never tried anything new.", author: "Albert Einstein", tag: "growth" },
+  { text: "The only impossible journey is the one you never begin.", author: "Tony Robbins", tag: "action" },
+  { text: "Do what you can, with what you have, where you are.", author: "Theodore Roosevelt", tag: "action" },
+  { text: "Start where you are. Use what you have. Do what you can.", author: "Arthur Ashe", tag: "action" },
+  { text: "It does not matter how slowly you go as long as you do not stop.", author: "Confucius", tag: "perseverance" },
+  { text: "Our greatest glory is not in never falling, but in rising every time we fall.", author: "Confucius", tag: "perseverance" },
+  { text: "The mind is everything. What you think you become.", author: "Buddha", tag: "mindset" },
+  { text: "Perseverance is not a long race; it is many short races one after another.", author: "Walter Elliot", tag: "perseverance" },
+  { text: "The secret of getting ahead is getting started.", author: "Mark Twain", tag: "action" },
+  { text: "Opportunities don't happen. You create them.", author: "Chris Grosser", tag: "purpose" },
+  { text: "You don't have to be great to start, but you have to start to be great.", author: "Zig Ziglar", tag: "action" },
+  { text: "There is no substitute for hard work.", author: "Thomas Edison", tag: "discipline" },
+  { text: "Little things make big days.", author: "Isabel Marant", tag: "life" },
+  { text: "It's not whether you get knocked down, it's whether you get up.", author: "Vince Lombardi", tag: "perseverance" },
+  { text: "If you are working on something exciting, it will keep you motivated.", author: "Steve Jobs", tag: "purpose" },
+  { text: "Dream big and dare to fail.", author: "Norman Vaughan", tag: "courage" },
+];
+
+export function randomLocalQuote() {
+  const q = QUOTES[Math.floor(Math.random() * QUOTES.length)];
+  return { ...q, source: "catalog" };
+}
